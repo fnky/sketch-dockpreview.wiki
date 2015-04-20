@@ -1,0 +1,1 @@
+This wiki has nothing of wonder. It will be populated in the near future, behold!
