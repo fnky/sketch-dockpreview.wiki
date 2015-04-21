@@ -2,12 +2,14 @@ To keep Dockpreview easy to maintain, there's a few guidelines to follow. This i
 
 ## Pull Requests
 
-When submitting a Pull Request, it must be a different branch with a short but descriptive name. Your commit messages should be no longer than 50 characters in the title, however if you'd like to describe what your commits do in-depth please use your editor for commits.
+This project follows the [agis/git-style-guide](https://github.com/agis-/git-style-guide).
 
-Also explain your what your changes do and why. This makes it easy to keep Pull Requests readable and maintainable.
+When submitting a Pull Request, it must be a new branch with a short but descriptive name. Your commit messages should be no longer than 50 characters in the title. However if your commits needs to be more descriptive please use your editor.
+
+Also explain your what your changes do and why in the Pull Request description. This makes it easy to keep Pull Requests readable and maintainable.
 
 ## Bug Reports
 
-If you found a bug or you have problems with Dockpreview, you can make a Pull Request that describes the issue you have descriptive enough for me to verify and test it.
+If you caught some bugs, or other problems create an issue that describes the issue enough for me to verify and test it.
 
-A bug report should explain what happens, how to reproduce it and any error logs e.g. from *Activity Monitor* or any one file you can find that could lead me closer to the problem.
+A bug report should explain what occurs, how to reproduce it and any error logs e.g. from *Console* or any log file you can find that could lead me closer to the problem.
